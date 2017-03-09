@@ -12,5 +12,5 @@
 ## Overview of Slow Start
 
 ## Overview of Limited Slow Start
->It is an optional modification to the slow start algorithm of TCP. It is proposed for a better performance of RCP when the congestion 
+>It is an optional modification to the slow start algorithm of TCP. It is proposed for a better performance of TCP  when the congestion window is large. The existing slow start algorithm might result in thousands of packet drops for TCP connections with large congestion windows(thousands or tens of thousands of MSSs(maximum segment size of the sender)). This happens because for a congestion window of that size each round trip time adds thousands of segments to the current size.  
 
