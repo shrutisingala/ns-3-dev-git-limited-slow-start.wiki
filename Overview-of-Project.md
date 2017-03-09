@@ -14,11 +14,15 @@
 ## Overview of Limited Slow Start
 >It is an optional modification to the slow start algorithm of TCP. It is proposed for a better performance of TCP  when the congestion window is large. The existing slow start algorithm might result in thousands of packet drops for TCP connections with large congestion windows(thousands or tens of thousands of MSSs(maximum segment size of the sender)). This happens because for a congestion window of that size each round trip time adds thousands of segments to the current size and the network can't handle that huge burst of packets. These huge number of drops will result in unnecessary retransmit timeouts. The TCP connection will enter into congestion avoidance phase and end up with a very small window size. It will take a huge number of round trip times for the TCP connection to recover its old congestion window size thus resulting in poor performance.
 >To solve this problem limited slow start uses an additional parameter called "max_ssthresh" along with "ssthresh" parameter of the original slow start algorithm. 
+
+
 >It modifies the slow start algorithm only when the congestion window "cwnd" value is greater than "max_ssthresh"     
-  >i.e    if cwnd <= max_ssthresh  
-          cwnd = cwnd + 1MSS for every ACK arrived (same as in original slow start algorithm)  
+  >i.e      if cwnd <= max_ssthresh
+  
+              cwnd = cwnd + 1MSS for every ACK arrived (same as in original slow start algorithm)  
       
- >when    max_ssthresh < cwnd <= ssthresh the congestion window is increased by at most ((max_ssthresh)/2) per rtt         during limited slow start   
+ >when    max_ssthresh < cwnd <= ssthresh 
+    the congestion window is increased by at most ((max_ssthresh)/2) per rtt  during limited slow start   
 >This is done as follow:  
         For each arriving ACK in slow-start:    
       If (cwnd <= max_ssthresh)  
