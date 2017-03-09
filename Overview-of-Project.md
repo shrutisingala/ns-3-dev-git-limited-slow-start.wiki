@@ -4,10 +4,10 @@
 * Project - Implementation of Limited Slow Start in ns-3
 * Students - Shruti Singala,Saranya,Neha.M
 * Mentors - Mohit P. Tahiliani , Ankit Deepak
-* Abstract - 
 
->Limited Slow-Start is an optional mechanism for limiting the number of segments by which the congestion window is increased for one window of data during slow-start, to improve performance of TCP connections with large congestion windows.
-
+###Abstract
+Limited slow start is a variant of the slow start mechanism (which is implemented in ns-3). It has been proposed by Sally Floyd as an experimental algorithm in RFC 3742. It is a optional mechanism for limiting the number of segments by which the congestion window is increased for one window of data during slow-start, in order to improve performance for TCP connections with large congestion windows. When slow-start results in a large increase in the congestion window in one round-trip time, a large number of packets might be dropped in the network. This can result in unnecessary retransmit timeouts for the TCP connection. The TCP connection could end up in the congestion avoidance phase with a very small congestion window, and could take a large number of round-trip times to recover its old congestion window. This is where limited slow start can come into picture, limiting the increase of congestion window thereby not too many packets at one go.
+Our project is aimed at implementing limited slow start in ns-3. 
 
 ## Overview of Slow Start
 
@@ -39,4 +39,10 @@ whereas in original slow start
       cwnd is increased by 1 MSS for each ACK arrived when cwnd < ssthresh 
       
 
-          
+___
+
+###References
+
+1. RFC 2581 - TCP Congestion Control
+2. RFC 3742 - Limited Slow-Start for TCP with Large Congestion Windows
+ 
