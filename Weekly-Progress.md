@@ -10,4 +10,6 @@ ___
 
 ##Week 2:
 
-* Identified the part of the code which implements slow start algorithm in ns-3
+* Identified the part of the code which implements slow start algorithm in ns-3  
+* Identified the part of the code which implements slow start algorithm and limited slow start algorithm in ns-2  
+* Understood that we have to implement a new method for limited slow start in the file /src/internet/model/tcp-congestion-ops.cc  
