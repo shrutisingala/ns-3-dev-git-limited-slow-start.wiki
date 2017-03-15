@@ -1,6 +1,4 @@
-# Weekly progress
-
-##Week 1:
+## Week 1:
 
 * Read the RFC 2581 - TCP Congestion Control  
 * Read the RFC 3742 - Limited Slow-Start for TCP with Large Congestion Windows
@@ -8,7 +6,7 @@
 
 ___
 
-##Week 2:
+## Week 2:
 
 * Identified the part of the code which implements slow start algorithm in ns-3  
 * Identified the part of the code which implements slow start algorithm and limited slow start algorithm in ns-2  
@@ -16,7 +14,7 @@ ___
 
 ___
 
-##Week 3:
+## Week 3:
 
 * Read through all the documentation of ns-3 related to our project.
 * Understood the coding style, naming, C++ language features and file layouts.
