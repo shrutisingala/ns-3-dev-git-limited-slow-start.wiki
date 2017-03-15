@@ -13,3 +13,14 @@ ___
 * Identified the part of the code which implements slow start algorithm in ns-3  
 * Identified the part of the code which implements slow start algorithm and limited slow start algorithm in ns-2  
 * Understood that we have to implement a new method for limited slow start in the file /src/internet/model/tcp-congestion-ops.cc  
+
+___
+
+##Week 3:
+
+* Read through all the documentation of ns-3 related to our project.
+* Understood the coding style, naming, C++ language features and file layouts.
+* Understood the DoForwardUp(), SendEmptyPacket() and SendDataPacket() functions in TCPSocketBase.cc
+* Found out how to add extra attributes in the code. 
+
+___
