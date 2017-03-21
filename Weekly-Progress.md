@@ -18,7 +18,10 @@ ___
 
 * Read through all the documentation of ns-3 related to our project.
 * Understood the coding style, naming, C++ language features and file layouts.
-* Understood the DoForwardUp(), SendEmptyPacket() and SendDataPacket() functions in TCPSocketBase.cc
 * Found out how to add extra attributes in the code. 
+* Understood the main difference between implementation of slow start and its variants in ns3 and ns2 : 
+     In ns2, a main method for limited slow start has been written, which is used to various tcp types like Tcp New Reno in their classes.
+     Whereas, in ns3, a slow start method is written for each of the tcp variants seperately and not inherited.
+* So, we will be first writing a method for limited slow start for tcp New Reno, which is the default Tcp type set in ns3.
 
 ___
