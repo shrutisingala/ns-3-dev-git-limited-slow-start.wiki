@@ -2,9 +2,10 @@
 
 This project is developed by:
 
+[Neha M](https://github.com/NehaM96), CSE Student at National Institute of Technology, Karnataka 
 [Shruti Singala](https://github.com/shrutisingala), CSE Student at National Institute of Technology, Karnataka  
 [Saranya Moore](https://github.com/saranya96), CSE Student at National Institute of Technology, Karnataka  
-[Neha Mohan](https://github.com/NehaM96), CSE Student at National Institute of Technology, Karnataka  
+ 
 
 Under the mentorship of:
 
