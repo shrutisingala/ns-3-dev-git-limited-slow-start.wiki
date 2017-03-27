@@ -23,26 +23,28 @@ To solve this problem limited slow start uses an additional parameter called "ma
 It modifies the slow start algorithm only when the congestion window "cwnd" value is greater than "max_ssthresh"     
   i.e      if cwnd <= max_ssthresh
   
-            cwnd = cwnd + SMSS for every ACK arrived (same as in original slow start algorithm)  
+            cwnd = cwnd + MSS (sender's maximum segment size) for every ACK arrived (same as in original slow start algorithm)  
       
  when    max_ssthresh < cwnd <= ssthresh 
     the congestion window is increased by at most ((max_ssthresh)/2) per rtt  during limited slow start   
 This is done as follow:  
         For each arriving ACK in slow-start:    
       If (cwnd <= max_ssthresh)  
-        cwnd += SMSS;  
+        cwnd += MSS;  
             else  
            K = int(cwnd/(0.5 max_ssthresh));  
-           cwnd += int(SMSS/K);  
+           cwnd += int(MSS/K);  
 
 i.e   During limited slow start,  
-          cwnd is increased by 1/K SMSS for each ACK arrived  where K = int(cwnd/(0.5 max_ssthresh)) when it satisfies  the following condition:  
+          cwnd is increased by 1/K MSS(sender's maximum segemnt size) for each ACK arrived  where K = int(cwnd/(0.5 max_ssthresh)) when it satisfies  the following condition:  
          max_ssthresh < cwnd <= ssthresh  
          
 ## Differences between Slow Start and Limited Slow Start
 
 * Slow Start compares cwnd with only one parameter, i.e., ssthresh whereas Limited Slow Start compares it with two parameters, namely, ssthresh and max_ssthresh.
-* Slow Start increases cwnd by 1 SMSS(Sender's Maximum Segment Size) when cwnd < ssthresh, on receiving every ACK, whereas in Limited Slow Start cwnd is increased in the same fashion as Slow Start when cwnd < max_ssthresh, but is increased by 1/K times SMSS when cwnd > max_ssthresh and cwnd < ssthresh. 
+* Slow Start increases cwnd by 1 MSS(sender's Maximum Segment Size) when cwnd < ssthresh, on receiving every ACK, whereas in Limited Slow Start cwnd is increased in the same fashion as Slow Start when cwnd < max_ssthresh, but is increased by 1/K times MSS when cwnd > max_ssthresh and cwnd < ssthresh. 
+* Limited slow start takes log(max_ssthresh) rtts to reach a cwnd of max_ssthresh and 
+      log(max_ssthresh) + (cwnd - max_ssthresh)/(max_ssthresh/2) for a 'cwnd' greater than max_ssthresh  
 
 ###References
 
