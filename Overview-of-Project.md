@@ -36,10 +36,13 @@ This is done as follow:
            cwnd += int(MSS/K);  
 
 i.e   During limited slow start,  
-        -  cwnd is increased by 1/K MSS(sender's maximum segemnt size) for each ACK arrived  where K = int(cwnd/(0.5     max_ssthresh)) when it satisfies  the following condition:  
-         max_ssthresh < cwnd <= ssthresh 
- -It takes log(max_ssthresh) rtts to reach a cwnd of max_ssthresh and 
-      log(max_ssthresh) + (cwnd - max_ssthresh)/(max_ssthresh/2) for a 'cwnd' greater than max_ssthresh   
+          cwnd is increased by 1/K MSS(sender's maximum segemnt size) for each ACK arrived  where K = int(cwnd/(0.5     max_ssthresh)) when it satisfies  the following condition: 
+
+                max_ssthresh < cwnd <= ssthresh    
+  
+ Limited slow start takes log(max_ssthresh) rtts to reach a cwnd of max_ssthresh and
+ 
+        log(max_ssthresh) + (cwnd - max_ssthresh)/(max_ssthresh/2) rtts for a 'cwnd' greater than max_ssthresh   
          
 ## Differences between Slow Start and Limited Slow Start
 
