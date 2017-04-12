@@ -10,7 +10,7 @@ ___
 ### (08/03/17 to 14/03/17)
 * Identified the part of the code which implements slow start algorithm in ns-3  
 * Identified the part of the code which implements slow start algorithm and limited slow start algorithm in ns-2  
-* Understood that we have to implement a new method for limited slow start in the file /src/internet/model/tcp-congestion-ops.cc  
+* Understood that we have to implement a new TCP class for limited slow start in the file /src/internet/model/tcp-congestion-ops.cc  
 
 ___
 
