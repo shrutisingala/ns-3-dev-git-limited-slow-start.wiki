@@ -50,10 +50,9 @@ Limited slow start takes log(max_ssthresh) rtts to reach a cwnd of max_ssthresh 
 ## Differences between Slow Start and Limited Slow Start
 
 * Slow Start compares cwnd with only one parameter, i.e., ssthresh whereas Limited Slow Start compares it with two parameters, namely, ssthresh and max_ssthresh.
-* Slow Start increases cwnd by 1 MSS(sender's Maximum Segment Size) when cwnd < ssthresh, on receiving every ACK, whereas in Limited Slow Start cwnd is increased in the same fashion as Slow Start when cwnd < max_ssthresh, but is increased by 1/K times MSS when cwnd > max_ssthresh and cwnd < ssthresh. 
+* Slow Start increases cwnd by 1 MSS(sender's Maximum Segment Size) when cwnd < ssthresh, on receiving every ACK, whereas in Limited Slow Start cwnd is increased in the same fashion as Slow Start when cwnd < max_ssthresh, but is increased by 1/K times MSS when cwnd > max_ssthresh and cwnd < ssthresh.
 
-
-###References
+### References
 
 1. RFC 2581 - TCP Congestion Control
 2. RFC 3742 - Limited Slow-Start for TCP with Large Congestion Windows
